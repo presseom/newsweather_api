@@ -1,0 +1,19 @@
+{
+  "region": "전북 전주",
+  "raw": {
+    "Facts": {
+      "dominant_sky": "흐림",
+      "tmin": 25,
+      "tmax": 32,
+      "max_pop": 80,
+      "pty": "4",
+      "wind_max": 5.0,
+      "hum_avg": 79
+    },
+    "Meta": {
+      "base": "20250905 1400",
+      "grid": "nx:63, ny:89",
+      "region": "전북 전주"
+    }
+  }
+}
